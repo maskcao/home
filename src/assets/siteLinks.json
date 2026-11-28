@@ -1,0 +1,32 @@
+[
+  {
+    "icon": "Blog",
+    "name": "博客-Notion",
+    "link": "https://blog.maskcao.top/"
+  },
+  {
+    "icon": "Blog",
+    "name": "博客-Curve",
+    "link": "https://blog.maskcao.top"
+  },
+  {
+    "icon": "CompactDisc",
+    "name": "叶川科技-主页",
+    "link": "https://link3.cc/maskcao"
+  },
+  {
+    "icon": "Compass",
+    "name": "叶川资源站",
+    "link": "https://maskcao.top/"
+  },
+  {
+    "icon": "Book",
+    "name": "Gitbook",
+    "link": "https://book.maskcao.top/"
+  },
+  {
+    "icon": "Fire",
+    "name": "Github博客",
+    "link": "https://maskcao.github.io/"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "download": [
+    {
+      "name": "UC网盘",
+      "icon": "DownloadOne",
+      "color": "#ff8f1f",
+      "colorLight": "#ffb25e",
+      "url": "https://drive.uc.cn/s/221a4f05ea414?public=1"
+    },
+    {
+      "name": "夸克网盘",
+      "icon": "Box",
+      "color": "#4d6bfe",
+      "colorLight": "#7f94ff",
+      "url": "https://pan.quark.cn/s/94dd45a36a9f"
+    },
+    {
+      "name": "迅雷云盘",
+      "icon": "DownloadTwo",
+      "color": "#1063ff",
+      "colorLight": "#4d8aff",
+      "url": "https://pan.xunlei.com/s/VP7V4JlGxp9CdoWSaZdKNE0A1?pwd=szz8#"
+    },
+    {
+      "name": "移动云盘",
+      "icon": "CloudStorage",
+      "color": "#0a7cd8",
+      "colorLight": "#4aa7ec",
+      "url": "https://yun.139.com/shareweb/#/w/i/2yA8zhTs74vat"
+    }
+  ],
+  "tutorial": {
+    "name": "使用教程",
+    "icon": "BookOpen",
+    "url": ""
+  },
+  "latestUpdate": {
+    "ycbox": {
+      "name": "YCBox",
+      "platform": "手机端",
+      "version": "v1.0.0",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "new",
+          "text": "YCBox 手机端首个版本发布，基于开源 TVBOX 二次开发"
+        },
+        {
+          "type": "new",
+          "text": "聚合 UC / 夸克 / 迅雷 / 移动云盘影视资源"
+        },
+        {
+          "type": "fix",
+          "text": "优化加载速度与播放流畅度"
+        }
+      ]
+    },
+    "yctv": {
+      "name": "YCTV",
+      "platform": "TV端",
+      "version": "v1.0.0",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "new",
+          "text": "YCTV 电视端首个版本发布，适配大屏遥控器操作"
+        },
+        {
+          "type": "new",
+          "text": "与手机端共用订阅接口，配置一次双端通用"
+        },
+        {
+          "type": "fix",
+          "text": "优化电视端解码兼容性"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Github",
+    "icon": "/images/icon/github.png",
+    "tip": "去 Github 看看",
+    "url": "https://github.com/maskcao"
+  },
+  {
+    "name": "BiliBili",
+    "icon": "/images/icon/bilibili.png",
+    "tip": "(゜-゜)つロ 干杯 ~",
+    "url": "https://space.bilibili.com/392667019"
+  },
+  {
+    "name": "QQ频道",
+    "icon": "/images/icon/qq.png",
+    "tip": "扫码加入 QQ 频道",
+    "qrcode": "/images/qq-channel.jpg",
+    "channelId": "c9501be5l6"
+  }
+]
