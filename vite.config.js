@@ -8,9 +8,13 @@ import AutoImport from "unplugin-auto-import/vite";
 import Components from "unplugin-vue-components/vite";
 import viteCompression from "vite-plugin-compression";
 
+// 部署基础路径：默认根路径，GitHub Pages 等子目录部署时通过 BASE_PATH 覆盖
+const base = process.env.BASE_PATH || "/";
+
 // https://vitejs.dev/config/
 export default ({ mode }) =>
   defineConfig({
+    base,
     plugins: [
       vue(),
       AutoImport({
@@ -47,7 +51,7 @@ export default ({ mode }) =>
           short_name: loadEnv(mode, process.cwd()).VITE_SITE_NAME,
           description: loadEnv(mode, process.cwd()).VITE_SITE_DES,
           display: "standalone",
-          start_url: "/",
+          start_url: base,
           theme_color: "#424242",
           background_color: "#424242",
           icons: [
