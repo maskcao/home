@@ -56,7 +56,12 @@ const getWidth = () => {
 };
 
 // 加载完成事件
+let isLoaded = false;
+// 加载兜底定时器
+let loadWatchdog = null;
 const loadComplete = () => {
+  if (isLoaded) return;
+  isLoaded = true;
   nextTick(() => {
     // 欢迎提示
     helloInit();
@@ -79,6 +84,15 @@ watch(
 onMounted(() => {
   // 自定义鼠标
   cursorInit();
+
+  // 加载兜底
+  // 壁纸等资源加载失败时，避免一直停留在加载页
+  loadWatchdog = setTimeout(() => {
+    if (!store.imgLoadStatus) {
+      store.setImgLoadStatus(true);
+      loadComplete();
+    }
+  }, 5000);
 
   // 屏蔽右键
   document.oncontextmenu = () => {
@@ -123,6 +137,7 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   window.removeEventListener("resize", getWidth);
+  clearTimeout(loadWatchdog);
 });
 </script>
 

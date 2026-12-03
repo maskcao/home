@@ -36,10 +36,14 @@ const emit = defineEmits(["loadComplete"]);
 // 请依据文件夹内的图片个数修改 Math.random() 后面的第一个数字
 const bgRandom = Math.floor(Math.random() * 10 + 1);
 
+// 本地壁纸路径
+// 使用 BASE_URL 拼接，兼容子目录部署（如 GitHub Pages 的 /home/）
+const localBgUrl = () => `${import.meta.env.BASE_URL}images/background${bgRandom}.jpg`;
+
 // 更换壁纸链接
 const changeBg = (type) => {
   if (type == 0) {
-    bgUrl.value = `/images/background${bgRandom}.jpg`;
+    bgUrl.value = localBgUrl();
   } else if (type == 1) {
     bgUrl.value = "https://api.dujin.org/bing/1920.php";
   } else if (type == 2) {
@@ -76,7 +80,7 @@ const imgLoadError = () => {
       fill: "#efefef",
     }),
   });
-  bgUrl.value = `/images/background${bgRandom}.jpg`;
+  bgUrl.value = localBgUrl();
 };
 
 // 监听壁纸切换

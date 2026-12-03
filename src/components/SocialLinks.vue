@@ -11,7 +11,7 @@
           @mouseenter="socialTip = item.tip"
           @mouseleave="socialTip = tipDefault"
         >
-          <img class="icon" :src="item.icon" height="24" />
+          <img class="icon" :src="assetUrl(item.icon)" height="24" />
         </a>
         <!-- 普通外链 -->
         <a
@@ -21,7 +21,7 @@
           @mouseenter="socialTip = item.tip"
           @mouseleave="socialTip = tipDefault"
         >
-          <img class="icon" :src="item.icon" height="24" />
+          <img class="icon" :src="assetUrl(item.icon)" height="24" />
         </a>
       </template>
     </div>
@@ -51,12 +51,16 @@ import socialLinks from "@/assets/socialLinks.json";
 const tipDefault = "通过这里联系我吧";
 const socialTip = ref(tipDefault);
 
+// 本地资源路径补全基础路径（兼容子目录部署，如 GitHub Pages 的 /home/）
+const assetUrl = (path) =>
+  path && path.startsWith("/") ? `${import.meta.env.BASE_URL}${path.slice(1)}` : path;
+
 // 二维码弹窗
 const qrDialogShow = ref(false);
 const qrData = reactive({ qrcode: "", name: "", channelId: "" });
 
 const openQrDialog = (data) => {
-  qrData.qrcode = data.qrcode;
+  qrData.qrcode = assetUrl(data.qrcode);
   qrData.name = data.name;
   qrData.channelId = data.channelId ?? "";
   qrDialogShow.value = true;
